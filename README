@@ -1,0 +1,61 @@
+What You Did Well
+Bootstrap Integration: Correctly linked Bootstrap CSS/JS and used the grid system (row, col-md-6, col-lg-3) for responsiveness.
+
+Semantic HTML: Used <nav>, <section>, and <footer> appropriately to structure the page.
+
+Responsive Navbar: Included navbar-toggler and collapse functionality for mobile devices.
+
+Consistent Layout: Sections are clearly separated (Hero, Services, Case Studies, Testimonials, CTA, Footer).
+
+Utility Classes: Used Bootstrap spacing (py-5, mt-3, g-4) effectively for clean spacing
+
+=========================================================================
+
+Issues Found
+Navbar Links: <a class="nav-link">Home</a> missing href attributes. All navigation links should point to sections or pages.
+
+Accessibility: Images missing alt attributes, which are important for screen readers and SEO.
+
+Consistency: Buttons sometimes used <a> without href. Better to use <a href="#"> or <button> consistently.
+
+Custom CSS:
+
+.hero-text lacked centering (margin: auto).
+
+.service-box img { width: 50px; } too small on large screens, should scale responsively.
+
+Footer: Minimal content; could include navigation or contact info for completeness.
+
+Responsiveness: Bootstrap handled most responsiveness, but custom CSS needed tweaks for small screens.
+
+=============================================================================
+
+Corrections Made
+Added href attributes to all navbar and button links.
+
+Added descriptive alt text to all images.
+
+Unified button usage with consistent Bootstrap classes (btn, btn-outline, btn-dark).
+
+Improved .hero-text centering and responsive scaling.
+
+Increased service icon size and made them responsive with max-width.
+
+Enhanced testimonial cards with subtle shadow for readability.
+
+Expanded footer text for professionalism.
+
+
+=================================================================================
+
+
+Key Takeaways
+Always include href and alt attributes for accessibility and usability.
+
+Use Bootstrap utilities for spacing and alignment instead of fixed widths.
+
+Keep custom CSS responsive — use max-width and height: auto for images.
+
+Consistency matters — buttons should be styled uniformly with Bootstrap classes.
+
+Enhance footer — add links or contact info for a professional finish.

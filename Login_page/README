@@ -1,0 +1,59 @@
+Issues Found
+HTML
+
+Typo: class="botton" → should be class="buttons".
+
+Buttons wrapped <a> tags incorrectly. Either use <a> styled as a button or <button> consistently.
+
+Inline styles (like width="35px") should be moved to CSS.
+
+==============================================================================
+
+CSS
+
+Invalid values:
+
+font-size: 10; → must be font-size: 10px;.
+
+padding-top: 30; → must be padding-top: 30px;.
+
+h1 { font: bold; } → should be h1 { font-weight: bold; }.
+
+Overuse of fixed margins (margin-left: 15rem;, margin-left: 10rem;) breaks responsiveness. Use margin: auto; or flex alignment instead.
+
+Duplicate/unused classes (.btn-1, .btn-2, .botton) clutter the stylesheet.
+
+Inconsistent button styling (some buttons used <a>, others <button>).
+
+Footer alignment relied on large fixed margins instead of flexbox.
+
+
+===================================================================================
+
+Corrections Made
+Unified button styles under .btn, .btn-primary, .btn-secondary.
+
+Removed redundant classes (.btn-1, .btn-2, .botton).
+
+Fixed invalid CSS values (px units, proper font-weight).
+
+Simplified layout margins for responsiveness.
+
+Added flex-wrap and column stacking in media queries for sections 4–7 and footer.
+
+Improved footer styling to be mobile-friendly.
+
+Added .menu-toggle for mobile navigation.
+
+====================================================================================
+
+Key Takeaways for Students
+Always validate CSS values (px, em, % units are required).
+
+Avoid fixed margins for layout — use flexbox or grid for responsiveness.
+
+Keep your CSS DRY (Don’t Repeat Yourself) — reuse classes instead of duplicating styles.
+
+Accessibility matters — always include alt text for images.
+
+Test on mobile — use Chrome DevTools or similar to check responsiveness.
